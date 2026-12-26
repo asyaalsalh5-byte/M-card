@@ -160,7 +160,7 @@ const GAMES={
 };
 const CHANNEL=""; // حط رابط قناتك بين العلامتين
 const REVIEWS=[]; // آراء حقيقية: ["نص الرأي","رأي تاني"]
-const DOLLAR=150; // سعر الدولار اليوم، غيّر هالرقم بس
+const DOLLAR=155; // سعر الدولار اليوم، غيّر هالرقم بس
 GAMES["ببجي موبايل"]=GAMES["ببجي موبايل"].map(v=>v.replace(/- (\d+)/,(m,p)=>"- "+Math.ceil(p*DOLLAR/150/5-1e-9)*5));
 // سعر البرامج: أقل كمية وتكلفتها بالدولار
 const APPS={"سول تشيل":{icon:"🎙️",bg:"linear-gradient(135deg,#6a2fd0,#e0479e)",min:1000,usd:1.8,unit:"كوينز"},"بيغو لايف":{icon:"🦖",bg:"linear-gradient(135deg,#0a8fd8,#1de0c0)",min:50,usd:0.92,unit:"ماسة"},"سوبر لايف":{icon:"🌟",bg:"linear-gradient(135deg,#e0571e,#f7b500)",min:300,usd:2.1,unit:"كوينز"},"لايكي لايف":{icon:"💖",bg:"linear-gradient(135deg,#d8125b,#7b2ff7)",min:100,usd:1.9,unit:"ماسة"}};
